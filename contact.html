@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ติดต่อ | ติณณากาญจน์ เหมหงษ์</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>body{font-family:'Prompt',sans-serif}.nl.active{background:#ede9fe;color:#6d28d9;font-weight:600}</style></head>
+<body class="bg-gradient-to-b from-white via-violet-50/40 to-sky-50 text-slate-700 min-h-screen flex flex-col">
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-violet-100">
+ <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+  <a href="index.html" class="font-semibold text-violet-700">ติณณากาญจน์ เหมหงษ์</a>
+  <nav class="hidden md:flex gap-1 ml-auto"><a href="index.html" class="nl  px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-violet-50">หน้าแรก</a><a href="about.html" class="nl  px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-violet-50">ประวัติ</a><a href="projects.html" class="nl  px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-violet-50">ผลงาน</a><a href="activities.html" class="nl  px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-violet-50">กิจกรรม & เกียรติบัตร</a><a href="contact.html" class="nl  px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-violet-50">ติดต่อ</a></nav>
+  <button id="mb" class="md:hidden text-2xl text-violet-700" aria-label="เมนู">☰</button></div>
+ <nav id="mm" class="hidden md:hidden flex-col px-4 pb-3"><a href="index.html" class="nl block px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-violet-50">หน้าแรก</a><a href="about.html" class="nl block px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-violet-50">ประวัติ</a><a href="projects.html" class="nl block px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-violet-50">ผลงาน</a><a href="activities.html" class="nl block px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-violet-50">กิจกรรม & เกียรติบัตร</a><a href="contact.html" class="nl block px-3 py-2 rounded-full text-sm text-slate-600 hover:bg-violet-50">ติดต่อ</a></nav></header>
+<main class="flex-1"><section class="max-w-6xl mx-auto px-4 pt-12 grid md:grid-cols-2 gap-10"><div><h1 class="text-3xl font-semibold text-violet-800">ติดต่อ</h1>
+<ul class="mt-6 space-y-3"><li>📧 tinnakan.sample@email.com</li><li>📞 08x-xxx-xxxx</li><li>💬 Line: @tinnakan</li><li>📷 Instagram: @tinnakan.h</li></ul>
+<!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qr-line.png -->
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~tinnakan" alt="QR Code Line" class="aspect-square w-44 object-cover mt-6 rounded-2xl border border-violet-100 bg-white p-2"></div>
+<form id="f" class="bg-white rounded-3xl p-6 border border-violet-100 space-y-4"><div><label class="text-sm">ชื่อ</label><input required class="w-full mt-1 border border-violet-200 rounded-xl px-4 py-2"></div>
+<div><label class="text-sm">อีเมล</label><input required type="email" class="w-full mt-1 border border-violet-200 rounded-xl px-4 py-2"></div>
+<div><label class="text-sm">ข้อความ</label><textarea required rows="5" class="w-full mt-1 border border-violet-200 rounded-xl px-4 py-2"></textarea></div>
+<button class="bg-violet-600 text-white px-6 py-3 rounded-full hover:bg-violet-700">ส่งข้อความ</button></form></section></main>
+<footer class="bg-violet-700 text-violet-100 mt-16"><div class="max-w-6xl mx-auto px-4 py-8 text-sm flex flex-col md:flex-row justify-between gap-3">
+ <p>© 2026 ติณณากาญจน์ เหมหงษ์ · โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p><p>Portfolio สำหรับ TCAS รอบ Portfolio · คณะศิลปศาสตร์ สาขาจิตวิทยา</p></div></footer>
+<script>
+const cur=location.pathname.split('/').pop()||'index.html';
+document.querySelectorAll('.nl').forEach(a=>{if(a.getAttribute('href')===cur)a.classList.add('active')});
+document.getElementById('mb').onclick=()=>{const m=document.getElementById('mm');m.classList.toggle('hidden');m.classList.toggle('flex')};
+document.querySelectorAll('img').forEach(i=>i.addEventListener('error',()=>{i.onerror=null;i.src='https://placehold.co/800x600/ede9fe/6d28d9?text=Image'}));
+document.getElementById('f').onsubmit=e=>{e.preventDefault();alert('ส่งข้อความเรียบร้อย (ตัวอย่าง: ต้องเชื่อมบริการส่งฟอร์มจริง เช่น Formspree)');e.target.reset()};</script></body></html>
